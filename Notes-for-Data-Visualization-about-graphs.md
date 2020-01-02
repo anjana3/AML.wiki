@@ -10,7 +10,7 @@
 
 > Pie charts are best to use when you are trying to compare parts of a whole. They do not show changes over time.
 
-** About Area Graph.**
+**About Area Graph**
 
 > Area graphs are very similar to line graphs. They can be used to track changes over time for one or more groups. Area graphs are good to use when you are tracking the changes in two or more related groups that make up one whole category (for example public and private groups).
 
